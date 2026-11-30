@@ -1,0 +1,17 @@
+# Secrets
+.mcp.json
+.env*
+
+# Personal configuration (only the .example.md templates are versioned)
+config/*.md
+!config/*.example.md
+
+# Generated reports
+output/*.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/settings.local.json
